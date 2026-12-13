@@ -4,6 +4,10 @@
 
 ![Visitor Badge](https://vbr.nathanchung.dev/badge?page_id=paperthink&color=ff69b4&style=flat-square&text=VISITORS)
 
+ <a href="https://github.com/paperthink">
+    <img src="https://komarev.com/ghpvc/?username=paperthink&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views">
+  </a>
+  
 
 Love   
             <br>  <img src="https://img.shields.io/badge/ Python-14354C?style=for-the-badge&logo=python&logoColor=white" height="40">
