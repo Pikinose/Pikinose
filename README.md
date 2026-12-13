@@ -9,7 +9,7 @@ Love
             <br>  <img src="https://img.shields.io/badge/ Python-14354C?style=for-the-badge&logo=python&logoColor=white" height="40">
            **and**  
 
-![AI-QUANTI](https://img.shields.io/badge/Money-Stuff-black?style=for-the-badge&logo=phonepe&logoColor=white) 
+![Voice](https://img.shields.io/badge/Voice-Stuff-black?style=for-the-badge&logo=elevenlabs&logoColor=white) 
 
 heehhe
 
